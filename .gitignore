@@ -1,0 +1,4 @@
+backend/shop.db
+*.db
+__pycache__/
+*.pyc
