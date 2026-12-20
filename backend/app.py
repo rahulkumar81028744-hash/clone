@@ -19,6 +19,7 @@ def init_db():
                 ("Cotton Oversized Tee", "Fashion", 599, 4.1),
                 ("Stainless Steel Bottle", "Home", 449, 4.5),
                 ("USB-C Fast Charger", "Electronics", 799, 4.2),
+  ("Smart Watch", "Electronics", 1999, 4.4),
             ])
 
 @app.after_request
