@@ -59,3 +59,12 @@ init_db()
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
     app.run(host="0.0.0.0", port=port)
+@app.get("/api/orders")
+def list_orders():
+    conn = get_db()
+    rows = conn.execute(
+        "SELECT id, customer_name, phone, address, total, created_at FROM orders ORDER BY id DESC"
+    ).fetchall()
+    conn.close()
+    return jsonify([dict(r) for r in rows])
+    
